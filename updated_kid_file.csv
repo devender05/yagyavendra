@@ -1,0 +1,52 @@
+Employee_ID,Name,Age,Gender,Department,Job_Role,Experience,Salary,Hours_Worked,Projects_Completed,Training_Hours,Attendance_Percentage,Performance_Score,Performance_Category
+K14281,Rahul Sharma,28.0,Male,IT,Developer,3.0,45000.0,140.0,4.0,50.0,92.0,6.0,Medium
+K54895,Priya Singh,32.0,Female,HR,HR Manager,7.0,60000.0,160.0,6.0,60.0,95.0,8.0,High
+K61130,Amit Verma,25.0,Male,Finance,Analyst,2.0,35000.0,120.0,3.0,40.0,88.0,5.0,Medium
+K79757,Neha Gupta,30.0,Female,Marketing,Executive,5.0,50000.0,150.0,5.0,55.0,90.0,7.0,Medium
+K12325,Rohit Meena,35.0,Male,IT,Team Lead,9.0,80000.0,180.0,8.0,70.0,96.0,9.0,High
+K96392,Sneha Jain,27.0,Female,Sales,Sales Executive,3.0,40000.0,130.0,4.0,45.0,89.0,6.0,Medium
+K55573,Vikas Yadav,29.0,Male,IT,Developer,4.0,48000.0,145.0,5.0,50.0,91.0,7.0,Medium
+K32775,Pooja Kumari,31.0,Female,HR,Recruiter,6.0,52000.0,155.0,6.0,60.0,93.0,8.0,High
+K76696,Arjun Singh,26.0,Male,Finance,Accountant,2.0,37000.0,125.0,3.0,40.0,87.0,5.0,Medium
+K13896,Kavita Sharma,34.0,Female,Marketing,Manager,8.0,70000.0,170.0,7.0,65.0,94.0,9.0,High
+K16679,Ankit Verma,29.0,Male,IT,Developer,4.0,46000.0,140.0,5.0,50.0,90.0,7.0,Medium
+K36598,Simran Kaur,33.0,Female,HR,Manager,7.0,62000.0,160.0,6.0,60.0,95.0,8.0,High
+K61130,Ravi Kumar,24.0,Male,Finance,Analyst,1.0,32000.0,110.0,2.0,30.0,85.0,4.0,Low
+K98274,Deepak Singh,36.0,Male,IT,Team Lead,10.0,85000.0,190.0,9.0,80.0,97.0,10.0,High
+K91203,Meena Sharma,28.0,Female,Sales,Executive,3.0,42000.0,135.0,4.0,45.0,90.0,6.0,Medium
+K72552,Karan Yadav,30.0,Male,Marketing,Executive,5.0,51000.0,150.0,5.0,55.0,92.0,7.0,Medium
+K85794,Nisha Jain,27.0,Female,HR,Recruiter,4.0,48000.0,145.0,5.0,50.0,91.0,7.0,Medium
+K33511,Manish Gupta,35.0,Male,Finance,Manager,9.0,78000.0,175.0,8.0,70.0,95.0,9.0,High
+K86577,Sanjay Verma,31.0,Male,IT,Developer,6.0,55000.0,160.0,6.0,60.0,93.0,8.0,High
+K73991,Anjali Singh,26.0,Female,Sales,Executive,2.0,38000.0,125.0,3.0,40.0,88.0,5.0,Medium
+K58027,Rohit Kumar,29.0,Male,IT,Developer,4.0,47000.0,145.0,5.0,50.0,91.0,7.0,Medium
+K10605,Priya Verma,32.0,Female,HR,Manager,7.0,61000.0,160.0,6.0,60.0,95.0,8.0,High
+K74106,Amit Singh,25.0,Male,Finance,Analyst,2.0,36000.0,120.0,3.0,40.0,88.0,5.0,Medium
+K80440,Neha Sharma,30.0,Female,Marketing,Executive,5.0,50000.0,150.0,5.0,55.0,90.0,7.0,Medium
+K75275,Deepak Meena,34.0,Male,IT,Team Lead,8.0,78000.0,180.0,8.0,70.0,96.0,9.0,High
+K63821,Sneha Gupta,27.0,Female,Sales,Executive,3.0,41000.0,130.0,4.0,45.0,89.0,6.0,Medium
+K29188,Vikas Singh,29.0,Male,IT,Developer,4.0,48000.0,145.0,5.0,50.0,91.0,7.0,Medium
+K46094,Pooja Jain,31.0,Female,HR,Recruiter,6.0,52000.0,155.0,6.0,60.0,93.0,8.0,High
+K22883,Arjun Kumar,26.0,Male,Finance,Analyst,2.0,37000.0,125.0,3.0,40.0,87.0,5.0,Medium
+K19222,Kavita Verma,34.0,Female,Marketing,Manager,8.0,70000.0,170.0,7.0,65.0,94.0,9.0,High
+K13931,Rahul Gupta,28.0,Male,IT,Developer,3.0,45000.0,140.0,4.0,50.0,92.0,6.0,Medium
+K47662,Priya Sharma,32.0,Female,HR,Manager,7.0,60000.0,160.0,6.0,60.0,95.0,8.0,High
+K57912,Amit Yadav,25.0,Male,Finance,Analyst,2.0,35000.0,120.0,3.0,40.0,88.0,5.0,Medium
+K33774,Neha Singh,30.0,Female,Marketing,Executive,5.0,50000.0,150.0,5.0,55.0,90.0,7.0,Medium
+K46134,Rohit Verma,35.0,Male,IT,Team Lead,9.0,80000.0,180.0,8.0,70.0,96.0,9.0,High
+K37858,Sneha Kumari,27.0,Female,Sales,Executive,3.0,40000.0,130.0,4.0,45.0,89.0,6.0,Medium
+K89632,Vikas Meena,29.0,Male,IT,Developer,4.0,48000.0,145.0,5.0,50.0,91.0,7.0,Medium
+K49419,Pooja Sharma,31.0,Female,HR,Recruiter,6.0,52000.0,155.0,6.0,60.0,93.0,8.0,High
+K48950,Arjun Verma,26.0,Male,Finance,Analyst,2.0,37000.0,125.0,3.0,40.0,87.0,5.0,Medium
+K78106,Kavita Singh,34.0,Female,Marketing,Manager,8.0,70000.0,170.0,7.0,65.0,94.0,9.0,High
+K49389,Rahul Singh,28.0,Male,IT,Developer,3.0,45000.0,140.0,4.0,50.0,92.0,6.0,Medium
+K79540,Priya Jain,32.0,Female,HR,Manager,7.0,60000.0,160.0,6.0,60.0,95.0,8.0,High
+K31997,Amit Gupta,25.0,Male,Finance,Analyst,2.0,35000.0,120.0,3.0,40.0,88.0,5.0,Medium
+K42477,Neha Kumari,30.0,Female,Marketing,Executive,5.0,50000.0,150.0,5.0,55.0,90.0,7.0,Medium
+K75552,Rohit Sharma,35.0,Male,IT,Team Lead,9.0,80000.0,180.0,8.0,70.0,96.0,9.0,High
+K31648,Sneha Verma,27.0,Female,Sales,Executive,3.0,40000.0,130.0,4.0,45.0,89.0,6.0,Medium
+K45427,Vikas Kumar,29.0,Male,IT,Developer,4.0,48000.0,145.0,5.0,50.0,91.0,7.0,Medium
+K44238,Pooja Singh,31.0,Female,HR,Recruiter,6.0,52000.0,155.0,6.0,60.0,93.0,8.0,High
+K85799,Arjun Sharma,26.0,Male,Finance,Analyst,2.0,37000.0,125.0,3.0,40.0,87.0,5.0,Medium
+K33067,Kavita Gupta,34.0,Female,Marketing,Manager,8.0,70000.0,170.0,7.0,65.0,94.0,9.0,High
+K84544,,,,,,,,,,,,,
